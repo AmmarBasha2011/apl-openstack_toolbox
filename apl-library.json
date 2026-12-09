@@ -1,20 +1,20 @@
 {
-  "name": "openstack_toolbox",
-  "package": "openstack-toolbox",
-  "version": "1.0.0",
-  "title": "مكتبة openstack_toolbox — مكتبة src للغة APL للغة APL",
-  "description": "مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة src.",
-  "entry": "openstack_toolbox_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openstack-toolbox"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openstack_toolbox"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openstack_toolbox"
+ "name": "openstack_toolbox",
+ "package": "openstack-toolbox",
+ "version": "1.0.0",
+ "title": "مكتبة openstack_toolbox للغة APL",
+ "description": "مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة src.",
+ "entry": "openstack_toolbox_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openstack-toolbox"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openstack_toolbox"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openstack_toolbox"
 }
